@@ -56,6 +56,10 @@
     }
   ],
   "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.4 <7.1.0": "^7.1.0",
+      "minimatch@>=10.0.0 <11.0.8": "^11.0.8"
+    },
     "onlyBuiltDependencies": [
       "esbuild"
     ]
